@@ -1,0 +1,11 @@
+SYNTHETIC two-person meeting. Made-up people and company. Nothing here is real.
+A: Thanks for jumping on. Quick sync on the Example Co onboarding rollout.
+B: Sure. The import step is failing for about one in ten CSV files.
+A: I'll send you three sample files by Wednesday so you can reproduce it.
+B: Great. I will write a failing test for the date format bug and open a pull request Thursday.
+A: Can you also update the runbook with the new retry setting?
+B: Yes, I'll update the runbook after the pull request merges.
+A: One question: do we need approval from finance before we raise the plan limit?
+B: I think so. Let me check with the finance lead and get back to you tomorrow.
+A: Okay. Action item for me: book the review call for next Monday.
+B: Sounds good. Nothing else from my side.

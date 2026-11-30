@@ -1,0 +1,80 @@
+{
+  "_synthetic": "SYNTHETIC fixture shaped like cluely-cli's sessions/get response. Made-up people. NOT real Cluely output; role values are assumed.",
+  "id": "synthetic-0001",
+  "state": "finished",
+  "title": "Example Co onboarding sync (synthetic)",
+  "summary": null,
+  "tags": [],
+  "createdAt": "2026-11-30T21:00:00Z",
+  "endedAt": "2026-11-30T21:01:00Z",
+  "attendees": [
+    {
+      "email": "a@example.invalid"
+    },
+    {
+      "email": "b@example.invalid"
+    }
+  ],
+  "transcript": [
+    {
+      "createdAt": "2026-11-30T21:00:00Z",
+      "relativeMs": 0,
+      "role": "other",
+      "text": "Thanks for jumping on. Quick sync on the Example Co onboarding rollout."
+    },
+    {
+      "createdAt": "2026-11-30T21:00:00Z",
+      "relativeMs": 4500,
+      "role": "user",
+      "text": "Sure. The import step is failing for about one in ten CSV files."
+    },
+    {
+      "createdAt": "2026-11-30T21:00:00Z",
+      "relativeMs": 9000,
+      "role": "other",
+      "text": "I'll send you three sample files by Wednesday so you can reproduce it."
+    },
+    {
+      "createdAt": "2026-11-30T21:00:00Z",
+      "relativeMs": 13500,
+      "role": "user",
+      "text": "Great. I will write a failing test for the date format bug and open a pull request Thursday."
+    },
+    {
+      "createdAt": "2026-11-30T21:00:00Z",
+      "relativeMs": 18000,
+      "role": "other",
+      "text": "Can you also update the runbook with the new retry setting?"
+    },
+    {
+      "createdAt": "2026-11-30T21:00:00Z",
+      "relativeMs": 22500,
+      "role": "user",
+      "text": "Yes, I'll update the runbook after the pull request merges."
+    },
+    {
+      "createdAt": "2026-11-30T21:00:00Z",
+      "relativeMs": 27000,
+      "role": "other",
+      "text": "One question: do we need approval from finance before we raise the plan limit?"
+    },
+    {
+      "createdAt": "2026-11-30T21:00:00Z",
+      "relativeMs": 31500,
+      "role": "user",
+      "text": "I think so. Let me check with the finance lead and get back to you tomorrow."
+    },
+    {
+      "createdAt": "2026-11-30T21:00:00Z",
+      "relativeMs": 36000,
+      "role": "other",
+      "text": "Okay. Action item for me: book the review call for next Monday."
+    },
+    {
+      "createdAt": "2026-11-30T21:00:00Z",
+      "relativeMs": 40500,
+      "role": "user",
+      "text": "Sounds good. Nothing else from my side."
+    }
+  ]
+}
